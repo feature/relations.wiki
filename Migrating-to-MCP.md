@@ -5,7 +5,7 @@ Relations use Stamina's own Minecraft API, thus it is not compatible with the [M
 
 ## Migrating
 
-Migrating should be fairly trivial and straightforward. Just replace the Minecraft API class, and member names with the MCP deobfuscated class and member names, and fix the imports.
+Migrating should be fairly trivial and straightforward. Just replace the Minecraft API class and member names, with the MCP deobfuscated class and member names, and fix the imports.
 
 
 ### Minecraft API to MCP mappings
